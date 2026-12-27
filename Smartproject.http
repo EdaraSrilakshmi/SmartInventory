@@ -1,0 +1,6 @@
+@Smartproject_HostAddress = http://localhost:5090
+
+GET {{Smartproject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
